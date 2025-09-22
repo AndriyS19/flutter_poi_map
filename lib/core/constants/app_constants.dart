@@ -9,5 +9,5 @@ class AppConstants {
   static const int clusterRadius = 50;
 
   static const String styleUrl = "https://tiles.basemaps.cartocdn.com/gl/positron-gl-style/style.json";
-  static const String apiKey = "bfd12b2bead068e6ba1a02973";
+  static const String apiKey = "YOUR_API_KEY";
 }
