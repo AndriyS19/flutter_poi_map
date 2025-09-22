@@ -1,0 +1,13 @@
+{
+  "id": "my-line-layer",
+  "type": "line",
+  "source": "my-data-source",
+  "layout": {
+    "line-join": "round",
+    "line-cap": "round"
+  },
+  "paint": {
+    "line-color": "#ff0000",
+    "line-width": 3
+  }
+}
