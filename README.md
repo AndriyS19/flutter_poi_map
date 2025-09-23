@@ -1,28 +1,23 @@
 # Flutter Map App
 
-Мобільний застосунок з картою, офлайн підтримкою та керуванням точками інтересу (POI).
+A mobile application with map support, offline mode, and management of points of interest (POI).
 
-## Особливості
+## Features
 
-- 📱 Крос-платформенний Flutter додаток
-- 🗺️ Інтеграція з MapLibre GL для відображення карт
-- 💾 Локальна база даних SQLite для зберігання POI
-- 🔄 BLoC архітектура для керування станом
-- 🌓 Підтримка світлої та темної теми
-- 📍 Кластеризація точок на карті
-- 🎨 Кастомні маркери для різних категорій POI
+- 📱 Cross-platform Flutter app  
+- 🗺️ Integration with MapLibre GL for map rendering  
+- 💾 Local SQLite database for storing POIs  
+- 🔄 BLoC architecture for state management  
+- 🌓 Support for light and dark themes  
+- 📍 Clustering of map points  
+- 🎨 Custom markers for different POI categories  
 
-## Технології
+## Technologies
 
-- **Flutter**: >= 3.0.0
-- **MapLibre GL**: Відображення карт
-- **SQLite**: Локальна база даних
-- **BLoC**: Керування станом
-- **Get It**: Dependency Injection
+- **Flutter**: >= 3.0.0  
+- **MapLibre GL**: Map rendering  
+- **SQLite**: Local database  
+- **BLoC**: State management  
+- **Get It**: Dependency Injection  
 
-## Встановлення
 
-1. Клонуйте репозиторій:
-```bash
-git clone [URL_РЕПОЗИТОРІЮ]
-cd flutter_map_app
